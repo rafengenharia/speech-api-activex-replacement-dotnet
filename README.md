@@ -7,3 +7,9 @@ Run for real: set `Speech__Key` and `Speech__Region`, then `dotnet run --project
 Tests: `dotnet test tests/Tests.csproj`.
 
 License: MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Ricardo Ferreira.
+
+## Skills e padrões / Engineering standards
+
+Este projeto segue as skills centrais SDD .NET: repositório [`rafengenharia/sdd-dotnet-skills`](https://github.com/rafengenharia/sdd-dotnet-skills), pasta `.ai/Skills/`. As mudanças de skill são feitas no repositório central.
+
+This project follows the central SDD .NET skills: repository [`rafengenharia/sdd-dotnet-skills`](https://github.com/rafengenharia/sdd-dotnet-skills), folder `.ai/Skills/`. Skill changes are made in the central repo.
